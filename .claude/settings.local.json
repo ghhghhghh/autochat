@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python main.py --port 5000)",
+      "Bash(curl -s http://127.0.0.1:5000/health)",
+      "Bash(Start-Process python *)",
+      "Bash(Start-Sleep -Seconds 3)",
+      "Bash(Invoke-WebRequest -Uri \"http://127.0.0.1:5000/health\" -UseBasicParsing)",
+      "Bash(Select-Object -ExpandProperty Content)",
+      "Bash(python *)",
+      "Bash(curl *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npx vite *)",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'http://localhost:5173' -UseBasicParsing | Select-Object -ExpandProperty Content\")",
+      "Bash(powershell -Command \"Invoke-WebRequest -Uri 'http://localhost:5173' -UseBasicParsing\")",
+      "Bash(Select-String -Pattern \"autochat|电商客服\")",
+      "Bash(netstat -ano)",
+      "Bash(powershell -Command \"\\(Invoke-WebRequest -Uri 'http://localhost:5174' -UseBasicParsing\\).Content\")",
+      "Bash(Test-Path *)",
+      "Bash(npx tsc *)",
+      "Bash(npx electron *)",
+      "Bash(taskkill /F /IM electron.exe)",
+      "Bash(powershell *)",
+      "Bash(npm config *)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ npm install)",
+      "Bash(rm -rf node_modules)",
+      "Bash(pnpm install *)",
+      "Bash(pnpm approve-builds *)",
+      "Bash(node install.js)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ pnpm install)",
+      "Bash(ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ node install.js)",
+      "Bash(pnpm dev *)",
+      "Bash(node start-dev.js)",
+      "Bash(VITE_DEV_PORT=5173 npx electron .)",
+      "Bash(mv backend/* python_backend/)",
+      "Bash(mv electron-app/renderer/src/* src/)",
+      "WebFetch(domain:github.com)",
+      "Bash(pip show *)"
+    ]
+  }
+}
